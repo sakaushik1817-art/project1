@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #222;
+}
+
+/* Header */
+header {
+    background: #102a43;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home Page */
+.home {
+    min-height: 500px;
+    background: linear-gradient(135deg, #102a43, #1e6091);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #38bdf8;
+}
+
+.home h2 {
+    margin-bottom: 15px;
+}
+
+.home p {
+    margin: 8px;
+}
+
+/* Other Pages */
+.content {
+    min-height: 500px;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.content h1 {
+    color: #102a43;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.content p {
+    margin: 18px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Cards */
+.card {
+    display: inline-block;
+    background: white;
+    padding: 25px;
+    margin: 15px;
+    width: 230px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    background: #dff6ff;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #102a43;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* Footer */
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+
+    .home h1 {
+        font-size: 28px;
+    }
+}
